@@ -1,0 +1,1844 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Install LinKit All with uv on Windows, macOS or Linux, add LibreOffice and a Chromium browser, connect your AI and check every tool with linkit doctor.">
+      
+      
+      
+        <link rel="canonical" href="https://linkit-all.github.io/docs/install/">
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../setup/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    <title>Install LinKit All on Windows, macOS and Linux</title>
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/desk.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><meta property="og:type" content="website">
+  <meta property="og:site_name" content="LinKit All">
+  <meta property="og:title" content="Install LinKit All on Windows, macOS and Linux">
+  <meta property="og:description" content="Install LinKit All with uv on Windows, macOS or Linux, add LibreOffice and a Chromium browser, connect your AI and check every tool with linkit doctor.">
+  <meta property="og:url" content="https://linkit-all.github.io/docs/install/">
+  <meta property="og:image" content="https://linkit-all.github.io/docs/assets/social.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="LinKit All: AI job search that runs on your computer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Install LinKit All on Windows, macOS and Linux">
+  <meta name="twitter:description" content="Install LinKit All with uv on Windows, macOS or Linux, add LibreOffice and a Chromium browser, connect your AI and check every tool with linkit doctor.">
+  <meta name="twitter:image" content="https://linkit-all.github.io/docs/assets/social.png">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#install" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="https://linkit-all.github.io/" title="LinKit All" class="md-header__button md-logo" aria-label="LinKit All" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LinKit All
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Install LinKit All on Windows, macOS and Linux
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/silentco2/LinKit-All" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    silentco2/LinKit-All
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="https://linkit-all.github.io/" title="LinKit All" class="md-nav__button md-logo" aria-label="LinKit All" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    LinKit All
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/silentco2/LinKit-All" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    silentco2/LinKit-All
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-you-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What you need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#install-linkit-all" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install LinKit All
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Install LinKit All">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-by-step-for-your-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step by step for your system
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#libreoffice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LibreOffice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#browser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Browser
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tectonic-latex-cvs-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tectonic (LaTeX CVs only)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai-providers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI providers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="AI providers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#codex-cli-and-claude-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Codex CLI and Claude CLI
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#api-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        API keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#local-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local models
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#settings-you-can-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Settings you can change
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup wizard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../free-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Free AI models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Using LinKit All
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Using LinKit All
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../linkedin-posts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LinkedIn hiring posts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../matching/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Matching
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../trust/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Job trust check
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tailoring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tailoring your CV
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../applying/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Applying
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../action-center/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Action Center
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scheduling-reports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scheduling and reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phone/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    On your phone
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../privacy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy and security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../results/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results and limits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scorecard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apply scorecard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Compared with AIHawk and ApplyPilot
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Compared with AIHawk and ApplyPilot
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    All three
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compare/aihawk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AIHawk alternative
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compare/applypilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ApplyPilot alternative
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../development/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Development
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-you-need" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What you need
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#install-linkit-all" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install LinKit All
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Install LinKit All">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#step-by-step-for-your-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Step by step for your system
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#libreoffice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        LibreOffice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#browser" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Browser
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tectonic-latex-cvs-only" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tectonic (LaTeX CVs only)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ai-providers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI providers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="AI providers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#codex-cli-and-claude-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Codex CLI and Claude CLI
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#api-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        API keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#local-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Local models
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#settings-you-can-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Settings you can change
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="install">Install<a class="headerlink" href="#install" title="Permanent link">&para;</a></h1>
+<h2 id="what-you-need">What you need<a class="headerlink" href="#what-you-need" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Python 3.11.5 or newer.</strong> <a href="https://docs.astral.sh/uv/">uv</a> can install it for you.</li>
+<li><strong>LibreOffice</strong>, to turn your CV into a PDF. Required for tailoring and applying.</li>
+<li>
+<p><strong><a href="https://www.chromium.org/getting-involved/download-chromium/">Chromium</a></strong>, to apply to
+  jobs. Not needed for finding and scoring jobs.</p>
+<div class="admonition note">
+<p class="admonition-title">You may already have it</p>
+<p>You do not need Chromium if you have Google Chrome, Microsoft Edge or Brave: LinKit
+All uses whichever it finds first. Edge comes with Windows, so on Windows there is
+nothing to install.</p>
+</div>
+<ul>
+<li><strong>An AI provider.</strong> See <a href="#ai-providers">AI providers</a> below.</li>
+<li><strong>Tectonic</strong>, only if your CV is a LaTeX file.</li>
+</ul>
+</li>
+</ul>
+<p>You do not need Node.js. The web page ships inside the Python package.</p>
+<h2 id="install-linkit-all">Install LinKit All<a class="headerlink" href="#install-linkit-all" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span>linkit-all
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>linkit<span class="w"> </span>doctor
+</code></pre></div>
+<p>To run the newest code instead of a release, use a source checkout: see
+<a href="../development/">Development</a>.</p>
+<h3 id="step-by-step-for-your-system">Step by step for your system<a class="headerlink" href="#step-by-step-for-your-system" title="Permanent link">&para;</a></h3>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Windows</label><label for="__tabbed_1_2">macOS</label><label for="__tabbed_1_3">Linux (Debian, Ubuntu)</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">powershell</span> <span class="n">-ExecutionPolicy</span> <span class="n">ByPass</span> <span class="n">-c</span> <span class="s2">"irm https://astral.sh/uv/install.ps1 | iex"</span>
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">uv</span> <span class="n">tool</span> <span class="n">install</span> <span class="n">linkit-all</span>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">linkit</span> <span class="n">doctor</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">linkit</span>
+</code></pre></div>
+<p>Edge comes with Windows, so you need no other browser. When LibreOffice is missing, the
+app offers <strong>Install it for me</strong>.</p>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>curl<span class="w"> </span>-LsSf<span class="w"> </span>https://astral.sh/uv/install.sh<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nb">source</span><span class="w"> </span><span class="nv">$HOME</span>/.local/bin/env
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>brew<span class="w"> </span>install<span class="w"> </span>--cask<span class="w"> </span>libreoffice<span class="w"> </span>google-chrome
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span>linkit-all
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>linkit<span class="w"> </span>doctor
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>linkit
+</code></pre></div>
+<p>Safari cannot be used: LinKit All needs Chrome, Edge, Brave or Chromium. If <code>linkit</code> is
+not found after the install, run <code>uv tool update-shell</code> and open a new terminal.</p>
+<p>Without Homebrew, get LibreOffice from <a href="https://www.libreoffice.org/download/">libreoffice.org</a>.
+LinKit All finds Chrome, Edge, Brave, Chromium and LibreOffice in <code>/Applications</code> or in
+your own <code>~/Applications</code>. The first time the vault remembers its key, macOS asks you to
+allow LinKit All to use the Keychain.</p>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>curl<span class="w"> </span>-LsSf<span class="w"> </span>https://astral.sh/uv/install.sh<span class="w"> </span><span class="p">|</span><span class="w"> </span>sh
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="nb">source</span><span class="w"> </span><span class="nv">$HOME</span>/.local/bin/env
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>libreoffice-writer
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>uv<span class="w"> </span>tool<span class="w"> </span>install<span class="w"> </span>linkit-all
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>linkit<span class="w"> </span>doctor
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>linkit
+</code></pre></div>
+<p>On Fedora use <code>sudo dnf install libreoffice-writer</code>; on Arch, <code>sudo pacman -S libreoffice-fresh</code>.
+If <code>linkit</code> is not found, run <code>uv tool update-shell</code> and open a new terminal.</p>
+<p>For applying, install Google Chrome. Download the <code>.deb</code> from
+<a href="https://www.google.com/chrome/">google.com/chrome</a>, then run
+<code>sudo apt install ./google-chrome-stable_current_amd64.deb</code>. Chrome on Linux is x86_64
+only. On ARM, install Chromium from your distribution's own package (not the Snap).</p>
+<p>Snap and Flatpak browsers and LibreOffice cannot be used: they cannot open the hidden data
+folder where LinKit All keeps its profiles. Ubuntu's <code>chromium-browser</code> is a Snap. LinKit All
+does not look them up (Flatpak) or skips them (Snap), and <code>linkit doctor</code> says so. Install the <code>.deb</code> or apt package instead.</p>
+<p>For CVs that look the same as in Word, install fonts that match Calibri, Cambria and
+Arial (optional): <code>sudo apt install fonts-crosextra-carlito fonts-crosextra-caladea
+fonts-liberation2</code>. For Arabic text add <code>fonts-noto-core</code>.</p>
+<ul>
+<li><strong>No screen</strong> (a server or an SSH session): turn off <strong>Settings &gt; Applying &gt; Show the
+  browser window</strong>, or the browser cannot start.</li>
+<li><strong>No keyring</strong> (no GNOME Keyring or KWallet running): everything works, but the vault
+  cannot remember its key, so it asks for your passphrase again after each restart.</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">What has been tested</p>
+<p>Every change runs a 1,000-job benchmark on Windows, macOS and Linux (GitHub Actions); the
+unit tests run locally before each push and on all three systems before a release. The full path above, from a clean machine to a practice run, has been
+checked by hand on Windows only so far.</p>
+</div>
+<p><code>linkit doctor</code> checks every outside tool and tells you what is missing. Each line starts
+with <code>ok</code>, <code>MISSING</code> or <code>optional</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>[ok] Python &gt;= 3.11.5: ...
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>[ok] LibreOffice: ...
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>[ok] Chromium browser: ...
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>[optional] Codex CLI: npm i -g @openai/codex
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>[optional] Claude CLI: https://claude.com/claude-code
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>[optional] Tectonic: LaTeX CVs only: https://tectonic-typesetting.github.io
+</code></pre></div>
+<p>The command exits with an error only when a required tool (Python or LibreOffice) is missing.</p>
+<p>Start the app with:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>linkit
+</code></pre></div>
+<p>This opens the web page at <code>http://127.0.0.1:8765</code>. Use <code>linkit serve --port 9000 --no-open</code>
+to change the port or to skip opening a browser.</p>
+<h2 id="libreoffice">LibreOffice<a class="headerlink" href="#libreoffice" title="Permanent link">&para;</a></h2>
+<p>LibreOffice turns your tailored CV into a PDF and lets LinKit All check that the layout did
+not change. You have two choices.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:2"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">Install LibreOffice normally</label><label for="__tabbed_2_2">Use the minimal bundle</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Download it from <a href="https://www.libreoffice.org/download/">libreoffice.org</a>. LinKit All
+finds it on your PATH or in the usual install folders.</p>
+</div>
+<div class="tabbed-block">
+<p>The full Windows install is about 1.6 GB. The minimal bundle is about 439 MB
+(a 145 MB zip). It is built from an existing LibreOffice install by
+<code>scripts/bundle_libreoffice.py</code>. Install it into LinKit All's data folder with:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>linkit<span class="w"> </span>install-libreoffice<span class="w"> </span>path/to/libreoffice-minimal.zip
+</code></pre></div>
+<p>The argument can be a zip file or a folder. The command checks that it contains
+<code>program/soffice.exe</code>, and refuses it if not. LinKit All uses this copy before any
+system install.</p>
+<p>You do not need to download it yourself on Windows (64-bit): the app offers an
+<strong>Install it for me</strong> button when LibreOffice is missing (a 145 MB download, about
+440 MB installed). It downloads the zip from the GitHub release
+<code>libreoffice-26.2.6-win-x64</code> of the project, checks its SHA-256 before unpacking, and
+installs it into the data folder.</p>
+<p>The bundle is for Windows x64 only. On macOS and Linux, install LibreOffice normally.</p>
+</div>
+</div>
+</div>
+<h2 id="browser">Browser<a class="headerlink" href="#browser" title="Permanent link">&para;</a></h2>
+<p>LinKit All drives a Chromium browser you already have: Google Chrome first, else Microsoft
+Edge, Brave or <a href="https://www.chromium.org/getting-involved/download-chromium/">Chromium</a>. It
+does not download one. Each job site gets its own browser profile inside the
+data folder, so logins and cookies are kept between runs and stay separate from your
+everyday browsing. The LinKit Fill extension goes in whichever browser you use day to day.</p>
+<h2 id="tectonic-latex-cvs-only">Tectonic (LaTeX CVs only)<a class="headerlink" href="#tectonic-latex-cvs-only" title="Permanent link">&para;</a></h2>
+<p>If your CV is a <code>.tex</code> file, install <a href="https://tectonic-typesetting.github.io">Tectonic</a> and
+make sure <code>tectonic</code> is on your PATH (or in <code>~/.cargo/bin</code>). On macOS run
+<code>brew install tectonic</code>. On other systems run your package manager, or follow
+<a href="https://tectonic-typesetting.github.io/en-US/install.html">Tectonic's install page</a>. Word, OpenDocument and PDF CVs do not need it.</p>
+<h2 id="ai-providers">AI providers<a class="headerlink" href="#ai-providers" title="Permanent link">&para;</a></h2>
+<p>LinKit All sends prompts to one AI provider. You choose it in the <a href="../setup/">setup wizard</a>
+or with environment variables.</p>
+<table>
+<thead>
+<tr>
+<th>Provider</th>
+<th><code>LINKIT_PROVIDER</code></th>
+<th>What you need</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT plan</td>
+<td><code>codex_cli</code> (default)</td>
+<td>Codex CLI installed and signed in</td>
+</tr>
+<tr>
+<td>Claude plan</td>
+<td><code>claude_cli</code></td>
+<td>Claude Code installed and signed in</td>
+</tr>
+<tr>
+<td>API key</td>
+<td><code>litellm</code></td>
+<td>A model name and an API key</td>
+</tr>
+<tr>
+<td>Local model</td>
+<td><code>litellm</code></td>
+<td>Ollama or LM Studio running on this computer</td>
+</tr>
+</tbody>
+</table>
+<p>Test any choice with:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>linkit<span class="w"> </span>ai-check<span class="w"> </span>--provider<span class="w"> </span>codex_cli
+</code></pre></div>
+<h3 id="codex-cli-and-claude-cli">Codex CLI and Claude CLI<a class="headerlink" href="#codex-cli-and-claude-cli" title="Permanent link">&para;</a></h3>
+<p>These use your own subscription.</p>
+<div class="admonition note">
+<p class="admonition-title">Plan limits</p>
+<p>Usage counts against <strong>your own plan limits</strong>. LinKit All keeps this low: free local
+ranking happens first, jobs are scored 10 to 20 at a time, and answers are cached by
+prompt. When a limit is hit, the run <strong>pauses</strong> and continues the next time you start
+it. Vendors can change their plan rules, so check them yourself.</p>
+</div>
+<p>Sign in to the CLI in your own terminal first. LinKit All calls it from an empty temporary
+folder with the CLI's own tools turned off, so the AI can only reply with text. One call
+runs at a time by default (<code>LINKIT_LLM_CONCURRENCY</code>, 1 to 3).</p>
+<h3 id="api-keys">API keys<a class="headerlink" href="#api-keys" title="Permanent link">&para;</a></h3>
+<p>Set the model and key in your environment. LinKit All does not store the key.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="3:2"><input checked="checked" id="__tabbed_3_1" name="__tabbed_3" type="radio" /><input id="__tabbed_3_2" name="__tabbed_3" type="radio" /><div class="tabbed-labels"><label for="__tabbed_3_1">Windows (PowerShell)</label><label for="__tabbed_3_2">macOS / Linux</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nv">$env:LINKIT_PROVIDER</span> <span class="p">=</span> <span class="s2">"litellm"</span>
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="nv">$env:LINKIT_MODEL</span> <span class="p">=</span> <span class="s2">"openai/gpt-5-mini"</span>
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a><span class="nv">$env:LINKIT_API_KEY</span> <span class="p">=</span> <span class="s2">"your-key"</span>
+</code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="nb">export</span><span class="w"> </span><span class="nv">LINKIT_PROVIDER</span><span class="o">=</span>litellm
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="nb">export</span><span class="w"> </span><span class="nv">LINKIT_MODEL</span><span class="o">=</span>openai/gpt-5-mini
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="nb">export</span><span class="w"> </span><span class="nv">LINKIT_API_KEY</span><span class="o">=</span>your-key
+</code></pre></div>
+</div>
+</div>
+</div>
+<p>If <code>LINKIT_API_KEY</code> is not set, the usual provider variables (such as <code>OPENAI_API_KEY</code>) are
+used. Model names follow <a href="https://docs.litellm.ai/">LiteLLM</a>, so many providers work.</p>
+<h3 id="local-models">Local models<a class="headerlink" href="#local-models" title="Permanent link">&para;</a></h3>
+<p>Run Ollama or LM Studio, then pick <strong>Local model</strong> in the wizard's AI step. The wizard
+scans for both and lists the models they have. You can also set it by hand:</p>
+<table>
+<thead>
+<tr>
+<th>Server</th>
+<th><code>LINKIT_MODEL</code></th>
+<th><code>LINKIT_API_BASE</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ollama</td>
+<td><code>ollama/&lt;model&gt;</code></td>
+<td><code>http://127.0.0.1:11434</code></td>
+</tr>
+<tr>
+<td>LM Studio</td>
+<td><code>openai/&lt;model&gt;</code></td>
+<td><code>http://127.0.0.1:1234/v1</code></td>
+</tr>
+</tbody>
+</table>
+<p>Nothing leaves your computer. Small models can score and tailor less accurately. Every
+answer is checked against a strict format and asked again when it is invalid (up to two
+more tries).</p>
+<h2 id="settings-you-can-change">Settings you can change<a class="headerlink" href="#settings-you-can-change" title="Permanent link">&para;</a></h2>
+<p>All environment settings use the <code>LINKIT_</code> prefix.</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>LINKIT_DATA_DIR</code></td>
+<td>your user data folder</td>
+<td>Where everything is stored</td>
+</tr>
+<tr>
+<td><code>LINKIT_LOG_LEVEL</code></td>
+<td><code>INFO</code></td>
+<td>Console log level</td>
+</tr>
+<tr>
+<td><code>LINKIT_PROVIDER</code></td>
+<td><code>codex_cli</code></td>
+<td><code>codex_cli</code>, <code>claude_cli</code> or <code>litellm</code></td>
+</tr>
+<tr>
+<td><code>LINKIT_MODEL</code></td>
+<td>provider's own</td>
+<td>Model name (required for <code>litellm</code>)</td>
+</tr>
+<tr>
+<td><code>LINKIT_API_KEY</code></td>
+<td>none</td>
+<td>API key for <code>litellm</code></td>
+</tr>
+<tr>
+<td><code>LINKIT_API_BASE</code></td>
+<td>none</td>
+<td>Local OpenAI-compatible server</td>
+</tr>
+<tr>
+<td><code>LINKIT_LLM_CONCURRENCY</code></td>
+<td><code>1</code></td>
+<td>Parallel AI calls, 1 to 3</td>
+</tr>
+<tr>
+<td><code>LINKIT_LLM_TIMEOUT_S</code></td>
+<td><code>300</code></td>
+<td>Seconds to wait for one AI call</td>
+</tr>
+<tr>
+<td><code>LINKIT_TAILOR_MAX_GROWTH</code></td>
+<td><code>0.10</code></td>
+<td>Most a segment may grow, in characters</td>
+</tr>
+<tr>
+<td><code>LINKIT_TAILOR_MAX_WORD_CHANGE</code></td>
+<td><code>0.15</code></td>
+<td>Most of the CV that may change, in words</td>
+</tr>
+<tr>
+<td><code>LINKIT_TAILOR_MIN_SSIM</code></td>
+<td><code>0.85</code></td>
+<td>Layout similarity needed on each page</td>
+</tr>
+<tr>
+<td><code>LINKIT_EMBEDDING_MODEL</code></td>
+<td>multilingual MiniLM</td>
+<td>Local ranking model</td>
+</tr>
+</tbody>
+</table>
+<p>A choice made in the wizard beats the environment. A command-line flag (<code>--provider</code>,
+<code>--model</code>) beats the wizard.</p>
+<p>The ranking model (about 220 MB) is downloaded once, the first time you rank jobs.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "search.highlight"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>

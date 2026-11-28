@@ -1,0 +1,2053 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Every linkit command: serve, doctor, run a single stage, bench, apply-probe, tailor a CV from the terminal, install LibreOffice, import a profile.">
+      
+      
+      
+        <link rel="canonical" href="https://linkit-all.github.io/docs/cli/">
+      
+      
+        <link rel="prev" href="../privacy/">
+      
+      
+        <link rel="next" href="../troubleshooting/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    <title>Command line reference for the linkit command</title>
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/desk.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><meta property="og:type" content="website">
+  <meta property="og:site_name" content="LinKit All">
+  <meta property="og:title" content="Command line reference for the linkit command">
+  <meta property="og:description" content="Every linkit command: serve, doctor, run a single stage, bench, apply-probe, tailor a CV from the terminal, install LibreOffice, import a profile.">
+  <meta property="og:url" content="https://linkit-all.github.io/docs/cli/">
+  <meta property="og:image" content="https://linkit-all.github.io/docs/assets/social.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="LinKit All: AI job search that runs on your computer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Command line reference for the linkit command">
+  <meta name="twitter:description" content="Every linkit command: serve, doctor, run a single stage, bench, apply-probe, tailor a CV from the terminal, install LibreOffice, import a profile.">
+  <meta name="twitter:image" content="https://linkit-all.github.io/docs/assets/social.png">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#command-line" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="https://linkit-all.github.io/" title="LinKit All" class="md-header__button md-logo" aria-label="LinKit All" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LinKit All
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Command line reference for the linkit command
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/silentco2/LinKit-All" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    silentco2/LinKit-All
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="https://linkit-all.github.io/" title="LinKit All" class="md-nav__button md-logo" aria-label="LinKit All" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    LinKit All
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/silentco2/LinKit-All" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    silentco2/LinKit-All
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../install/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup wizard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../free-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Free AI models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Using LinKit All
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Using LinKit All
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../linkedin-posts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LinkedIn hiring posts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../matching/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Matching
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../trust/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Job trust check
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tailoring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tailoring your CV
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../applying/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Applying
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../action-center/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Action Center
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scheduling-reports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scheduling and reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phone/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    On your phone
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../privacy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy and security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-serve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit serve
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-doctor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit doctor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-install-libreoffice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit install-libreoffice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-ai-check" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit ai-check
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-profile-import" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit profile import
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-search-import" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit search import
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit run
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit status
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-jobs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit jobs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-tailor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit tailor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-discover-boards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit discover-boards
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-seed-boards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit seed-boards
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-find-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit find-board
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-filter-audit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit filter-audit
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-why-missed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit why-missed
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-bench" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit bench
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-apply-probe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit apply-probe
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../results/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results and limits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scorecard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apply scorecard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Compared with AIHawk and ApplyPilot
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Compared with AIHawk and ApplyPilot
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    All three
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compare/aihawk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AIHawk alternative
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compare/applypilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ApplyPilot alternative
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../development/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Development
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-serve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit serve
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-doctor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit doctor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-install-libreoffice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit install-libreoffice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-ai-check" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit ai-check
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-profile-import" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit profile import
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-search-import" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit search import
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-run" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit run
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-status" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit status
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-jobs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit jobs
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-tailor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit tailor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-discover-boards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit discover-boards
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-seed-boards" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit seed-boards
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-find-board" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit find-board
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-filter-audit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit filter-audit
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-why-missed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit why-missed
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-bench" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit bench
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#linkit-apply-probe" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        linkit apply-probe
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="command-line">Command line<a class="headerlink" href="#command-line" title="Permanent link">&para;</a></h1>
+<p>The command is <code>linkit</code>. Run <code>linkit --help</code>, or <code>linkit &lt;command&gt; --help</code>, for the built-in text.
+This page lists every command and option.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>linkit [--version] [--help] &lt;command&gt;
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(none)</td>
+<td>Same as <code>linkit serve</code></td>
+</tr>
+<tr>
+<td><a href="#linkit-serve"><code>serve</code></a></td>
+<td>Start the web page</td>
+</tr>
+<tr>
+<td><a href="#linkit-doctor"><code>doctor</code></a></td>
+<td>Check outside tools</td>
+</tr>
+<tr>
+<td><a href="#linkit-install-libreoffice"><code>install-libreoffice</code></a></td>
+<td>Install the minimal LibreOffice</td>
+</tr>
+<tr>
+<td><a href="#linkit-ai-check"><code>ai-check</code></a></td>
+<td>Test the AI provider</td>
+</tr>
+<tr>
+<td><a href="#linkit-profile-import"><code>profile import</code></a></td>
+<td>Load a profile from JSON</td>
+</tr>
+<tr>
+<td><a href="#linkit-search-import"><code>search import</code></a></td>
+<td>Load search settings from TOML</td>
+</tr>
+<tr>
+<td><a href="#linkit-run"><code>run &lt;stage&gt;</code></a></td>
+<td>Run one pipeline stage</td>
+</tr>
+<tr>
+<td><a href="#linkit-status"><code>status</code></a></td>
+<td>Job counts by state and tier</td>
+</tr>
+<tr>
+<td><a href="#linkit-jobs"><code>jobs</code></a></td>
+<td>List jobs</td>
+</tr>
+<tr>
+<td><a href="#linkit-tailor"><code>tailor</code></a></td>
+<td>Tailor your CV to a job text</td>
+</tr>
+<tr>
+<td><a href="#linkit-discover-boards"><code>discover-boards</code></a></td>
+<td>Find company job boards in Common Crawl</td>
+</tr>
+<tr>
+<td><a href="#linkit-seed-boards"><code>seed-boards</code></a></td>
+<td>Store the bundled list of company job boards</td>
+</tr>
+<tr>
+<td><a href="#linkit-find-board"><code>find-board</code></a></td>
+<td>Look a company up on the job-board platforms</td>
+</tr>
+<tr>
+<td><a href="#linkit-filter-audit"><code>filter-audit</code></a></td>
+<td>Show what each title word in your filters decides</td>
+</tr>
+<tr>
+<td><a href="#linkit-why-missed"><code>why-missed</code></a></td>
+<td>Explain why a posting is not in your list</td>
+</tr>
+<tr>
+<td><a href="#linkit-bench"><code>bench</code></a></td>
+<td>Measure quality on built-in fake jobs</td>
+</tr>
+<tr>
+<td><a href="#linkit-apply-probe"><code>apply-probe</code></a></td>
+<td>Try real postings in Practice mode</td>
+</tr>
+</tbody>
+</table>
+<p><code>linkit --version</code> prints the installed version.</p>
+<p>A typical session without the web page:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>linkit<span class="w"> </span>profile<span class="w"> </span>import<span class="w"> </span>profile.json
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>linkit<span class="w"> </span>search<span class="w"> </span>import<span class="w"> </span>search.toml
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>linkit<span class="w"> </span>run<span class="w"> </span>discover
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>linkit<span class="w"> </span>run<span class="w"> </span>enrich
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>linkit<span class="w"> </span>run<span class="w"> </span>rank
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>linkit<span class="w"> </span>run<span class="w"> </span>score
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>linkit<span class="w"> </span><span class="nb">jobs</span><span class="w"> </span>--tier<span class="w"> </span>mid
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>linkit<span class="w"> </span>run<span class="w"> </span>apply<span class="w">        </span><span class="c1"># a dry run unless live applying is on</span>
+</code></pre></div>
+<p>Settings that come from environment variables (<code>LINKIT_DATA_DIR</code> and the others) are listed on
+the <a href="../install/#settings-you-can-change">Install</a> page.</p>
+<h2 id="linkit-serve"><code>linkit serve</code><a class="headerlink" href="#linkit-serve" title="Permanent link">&para;</a></h2>
+<p>Start the local web page on <code>127.0.0.1</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--port INTEGER</code></td>
+<td><code>8765</code></td>
+<td>Local port</td>
+</tr>
+<tr>
+<td><code>--open</code> / <code>--no-open</code></td>
+<td><code>--open</code></td>
+<td>Open a browser tab</td>
+</tr>
+</tbody>
+</table>
+<h2 id="linkit-doctor"><code>linkit doctor</code><a class="headerlink" href="#linkit-doctor" title="Permanent link">&para;</a></h2>
+<p>Check Python (3.11.5 or newer), LibreOffice, a Chromium browser (Chromium, Chrome, Edge or Brave), Codex CLI, Claude CLI and Tectonic.
+Prints <code>ok</code>, <code>MISSING</code> or <code>optional</code> for each. Exits with code 1 if Python or LibreOffice
+is missing. No options.</p>
+<h2 id="linkit-install-libreoffice"><code>linkit install-libreoffice</code><a class="headerlink" href="#linkit-install-libreoffice" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>linkit install-libreoffice SOURCE
+</code></pre></div>
+<p><code>SOURCE</code> is the minimal LibreOffice zip or folder made by <code>scripts/bundle_libreoffice.py</code>. It is
+installed into the data folder and used before any system LibreOffice. The command fails if the
+source has no <code>program/soffice.exe</code>.</p>
+<h2 id="linkit-ai-check"><code>linkit ai-check</code><a class="headerlink" href="#linkit-ai-check" title="Permanent link">&para;</a></h2>
+<p>Send a tiny test prompt to the AI provider.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--provider TEXT</code></td>
+<td><code>codex_cli</code>, <code>claude_cli</code>, <code>litellm</code> or <code>free</code></td>
+</tr>
+<tr>
+<td><code>--model TEXT</code></td>
+<td>Model name. Default is the provider's own.</td>
+</tr>
+</tbody>
+</table>
+<p>Without options it uses your wizard choice or the <code>LINKIT_*</code> environment. With
+<a href="../free-ai/">free models</a> it tests each free provider on its own and names the ones that fail.
+Exits with code 1 if the check fails (with free models: if none works).</p>
+<h2 id="linkit-profile-import"><code>linkit profile import</code><a class="headerlink" href="#linkit-profile-import" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>linkit profile import PATH
+</code></pre></div>
+<p>Load a JSON file with <code>full_name</code>, <code>email</code>, <code>phone</code>, <code>location</code>, <code>skills</code>, <code>cv_path</code> and
+<code>locked_facts</code>. <code>full_name</code>, <code>email</code> and <code>cv_path</code> are required. The CV can be <code>.docx</code>, <code>.odt</code>,
+<code>.pdf</code> or <code>.tex</code>. See <a href="../profile.example.json"><code>profile.example.json</code></a>.</p>
+<h2 id="linkit-search-import"><code>linkit search import</code><a class="headerlink" href="#linkit-search-import" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>linkit search import PATH
+</code></pre></div>
+<p>Load a <code>search.toml</code> file. See <a href="../search.example.toml"><code>search.example.toml</code></a>. It prints how many
+queries, locations and companies it saved. An invalid file is refused with the reason.</p>
+<h2 id="linkit-run"><code>linkit run</code><a class="headerlink" href="#linkit-run" title="Permanent link">&para;</a></h2>
+<p>Run one pipeline stage. Stages are independent and can be repeated. They use the saved search
+settings, so import them or use the wizard first.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Stage</th>
+<th>Options</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>linkit run discover</code></td>
+<td>Fetch jobs from every source. Resumes an unfinished run.</td>
+<td><code>--new</code> starts a new run</td>
+</tr>
+<tr>
+<td><code>linkit run enrich</code></td>
+<td>Fetch missing job descriptions</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>linkit run rank</code></td>
+<td>Hard filters and local ranking</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>linkit run score</code></td>
+<td>AI scoring and tiers</td>
+<td><code>--provider</code>, <code>--model</code></td>
+</tr>
+<tr>
+<td><code>linkit run apply</code></td>
+<td>Tailor and fill applications. A dry run unless live applying is on.</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p><code>discover</code> also prints sources that were skipped and the errors it met.</p>
+<h2 id="linkit-status"><code>linkit status</code><a class="headerlink" href="#linkit-status" title="Permanent link">&para;</a></h2>
+<p>Print the number of jobs in each state, and in each tier.</p>
+<h2 id="linkit-jobs"><code>linkit jobs</code><a class="headerlink" href="#linkit-jobs" title="Permanent link">&para;</a></h2>
+<p>List jobs, best first.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--tier TEXT</code></td>
+<td>all</td>
+<td><code>high</code>, <code>mid</code> or <code>low</code></td>
+</tr>
+<tr>
+<td><code>--state TEXT</code></td>
+<td>all</td>
+<td>A job state, for example <code>ranked</code> or <code>awaiting_review</code></td>
+</tr>
+<tr>
+<td><code>--limit INTEGER</code></td>
+<td><code>20</code></td>
+<td>Rows to show</td>
+</tr>
+</tbody>
+</table>
+<h2 id="linkit-tailor"><code>linkit tailor</code><a class="headerlink" href="#linkit-tailor" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>linkit tailor JD [--title TEXT] [--company TEXT] [--out PATH] [--provider TEXT] [--model TEXT]
+</code></pre></div>
+<p>Tailor your saved CV to the job description in the text file <code>JD</code>. Prints the red-line patch list,
+the layout check, and the path of the PDF.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--title TEXT</code></td>
+<td>Job title</td>
+</tr>
+<tr>
+<td><code>--company TEXT</code></td>
+<td>Company name</td>
+</tr>
+<tr>
+<td><code>--out PATH</code></td>
+<td>Output folder. Default is a new folder under <code>tailored/</code> in the data folder.</td>
+</tr>
+<tr>
+<td><code>--provider TEXT</code>, <code>--model TEXT</code></td>
+<td>Override the AI choice</td>
+</tr>
+</tbody>
+</table>
+<p>This is for checking what tailoring does. The web page and <code>linkit run apply</code> tailor
+automatically.</p>
+<h2 id="linkit-discover-boards"><code>linkit discover-boards</code><a class="headerlink" href="#linkit-discover-boards" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>linkit discover-boards [--ats TEXT]... [--max-per-ats INTEGER]
+</code></pre></div>
+<p>Look up company job boards in Common Crawl's public index and store them, so the next
+discovery crawls them too. Only Common Crawl is contacted; nothing about you is sent.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--ats TEXT</code></td>
+<td>all</td>
+<td>Only this applicant tracking system (repeat for more)</td>
+</tr>
+<tr>
+<td><code>--max-per-ats INTEGER</code></td>
+<td><code>5000</code></td>
+<td>Boards to keep per system</td>
+</tr>
+</tbody>
+</table>
+<h2 id="linkit-seed-boards"><code>linkit seed-boards</code><a class="headerlink" href="#linkit-seed-boards" title="Permanent link">&para;</a></h2>
+<p>Store the bundled list of company job boards. They are crawled only when <em>use discovered
+boards</em> is on. Prints how many boards were new. No options.</p>
+<h2 id="linkit-find-board"><code>linkit find-board</code><a class="headerlink" href="#linkit-find-board" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>linkit find-board NAME... [--add]
+</code></pre></div>
+<p>Look each company name up on the job-board platforms LinKit All reads (Greenhouse, Lever, Ashby
+and others). Prints each board found with its job count. Only the company name is sent. A name
+with no board is reported, so you can paste its careers page instead.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--add</code></td>
+<td>off</td>
+<td>Save the boards found to your company sources</td>
+</tr>
+</tbody>
+</table>
+<p>Without <code>--add</code> nothing is saved.</p>
+<h2 id="linkit-filter-audit"><code>linkit filter-audit</code><a class="headerlink" href="#linkit-filter-audit" title="Permanent link">&para;</a></h2>
+<p>Show, for each include or exclude title word in your filters, how many jobs it matched and their
+average AI score. Read-only. Needs your search to be set up. No options.</p>
+<h2 id="linkit-why-missed"><code>linkit why-missed</code><a class="headerlink" href="#linkit-why-missed" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>linkit why-missed URL
+</code></pre></div>
+<p>Explain why a posting you found yourself is not in your list. Read-only. Needs your search to be
+set up.</p>
+<h2 id="linkit-bench"><code>linkit bench</code><a class="headerlink" href="#linkit-bench" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>linkit bench [--jobs INTEGER] [--seed INTEGER] [--out PATH] [--apply INTEGER]
+</code></pre></div>
+<p>Measure finding, duplicate removal, the scam and ghost checks, ranking and the CV tailoring
+guard on a built-in fake job board, and write the numbers to <code>bench.json</code>. It touches none of
+your data and no real site, and the AI is a scripted stand-in. The same seed gives the same
+numbers.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--jobs INTEGER</code></td>
+<td><code>10000</code></td>
+<td>Fake jobs to generate (at least 10)</td>
+</tr>
+<tr>
+<td><code>--seed INTEGER</code></td>
+<td><code>1</code></td>
+<td>Same seed, same jobs</td>
+</tr>
+<tr>
+<td><code>--out PATH</code></td>
+<td><code>bench.json</code></td>
+<td>Where to write the numbers</td>
+</tr>
+<tr>
+<td><code>--apply INTEGER</code></td>
+<td><code>0</code></td>
+<td>Also fill this many fake application forms in Practice mode (needs a browser)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="linkit-apply-probe"><code>linkit apply-probe</code><a class="headerlink" href="#linkit-apply-probe" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>linkit apply-probe [--per-source INTEGER] [--job INTEGER]... [--limit INTEGER] [--restore] [--scorecard PATH] [--provider TEXT] [--model TEXT]
+</code></pre></div>
+<p>Apply in Practice mode to real postings already in your job list, one per source by default,
+then report where each one got to. Nothing is submitted, and the CV is sent as uploaded. The
+<a href="../scorecard/">scorecard</a> was made with it.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--per-source INTEGER</code></td>
+<td><code>1</code></td>
+<td>Jobs to try per source</td>
+</tr>
+<tr>
+<td><code>--job INTEGER</code></td>
+<td>none</td>
+<td>Exact job ids (repeat for more)</td>
+</tr>
+<tr>
+<td><code>--limit INTEGER</code></td>
+<td><code>60</code></td>
+<td>At most this many jobs in all</td>
+</tr>
+<tr>
+<td><code>--restore</code></td>
+<td>off</td>
+<td>Only put back jobs an earlier test borrowed</td>
+</tr>
+<tr>
+<td><code>--scorecard PATH</code></td>
+<td>none</td>
+<td>Also write a per-platform summary to this file</td>
+</tr>
+<tr>
+<td><code>--provider TEXT</code>, <code>--model TEXT</code></td>
+<td>none</td>
+<td>Override the AI choice</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "search.highlight"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>

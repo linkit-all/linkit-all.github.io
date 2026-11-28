@@ -1,0 +1,1728 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="The four-step first run of LinKit All: upload your CV, pick an AI (ChatGPT or Claude plan, API key or local model), check what was found, choose jobs.">
+      
+      
+      
+        <link rel="canonical" href="https://linkit-all.github.io/docs/setup/">
+      
+      
+        <link rel="prev" href="../install/">
+      
+      
+        <link rel="next" href="../free-ai/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/favicon.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    <title>First-run setup: CV, AI and the jobs you want</title>
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/desk.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"><meta property="og:type" content="website">
+  <meta property="og:site_name" content="LinKit All">
+  <meta property="og:title" content="First-run setup: CV, AI and the jobs you want">
+  <meta property="og:description" content="The four-step first run of LinKit All: upload your CV, pick an AI (ChatGPT or Claude plan, API key or local model), check what was found, choose jobs.">
+  <meta property="og:url" content="https://linkit-all.github.io/docs/setup/">
+  <meta property="og:image" content="https://linkit-all.github.io/docs/assets/social.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="LinKit All: AI job search that runs on your computer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="First-run setup: CV, AI and the jobs you want">
+  <meta name="twitter:description" content="The four-step first run of LinKit All: upload your CV, pick an AI (ChatGPT or Claude plan, API key or local model), check what was found, choose jobs.">
+  <meta name="twitter:image" content="https://linkit-all.github.io/docs/assets/social.png">
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#setup-wizard" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="https://linkit-all.github.io/" title="LinKit All" class="md-header__button md-logo" aria-label="LinKit All" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LinKit All
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              First-run setup: CV, AI and the jobs you want
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/silentco2/LinKit-All" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    silentco2/LinKit-All
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="https://linkit-all.github.io/" title="LinKit All" class="md-nav__button md-logo" aria-label="LinKit All" data-md-component="logo">
+      
+  <img src="../assets/logo.svg" alt="logo">
+
+    </a>
+    LinKit All
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/silentco2/LinKit-All" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    silentco2/LinKit-All
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting started
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Getting started
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../install/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup wizard
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setup wizard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-profile-and-cv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Profile and CV
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. AI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-search" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Search
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-filters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Filters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-application-answers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Application answers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-applying" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Applying
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-vault" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Vault
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-email" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Email
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Email">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#outlook-hotmail-live-and-msn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outlook, Hotmail, Live and MSN
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-api-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. API keys
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-finish" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Finish
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../free-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Free AI models
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Using LinKit All
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Using LinKit All
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../linkedin-posts/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    LinkedIn hiring posts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../matching/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Matching
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../trust/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Job trust check
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tailoring/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tailoring your CV
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../applying/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Applying
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../action-center/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Action Center
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scheduling-reports/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Scheduling and reports
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../phone/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    On your phone
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../privacy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Privacy and security
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../results/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Results and limits
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scorecard/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Apply scorecard
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_6" id="__nav_4_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Compared with AIHawk and ApplyPilot
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Compared with AIHawk and ApplyPilot
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compare/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    All three
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compare/aihawk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AIHawk alternative
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../compare/applypilot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ApplyPilot alternative
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../development/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Development
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-profile-and-cv" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Profile and CV
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. AI
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-search" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Search
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-filters" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Filters
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-application-answers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Application answers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-applying" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Applying
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-vault" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Vault
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-email" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Email
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Email">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#outlook-hotmail-live-and-msn" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Outlook, Hotmail, Live and MSN
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-api-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. API keys
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-finish" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Finish
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="setup-wizard">Setup wizard<a class="headerlink" href="#setup-wizard" title="Permanent link">&para;</a></h1>
+<p>Run <code>linkit</code>, then open <strong>Setup</strong> in the left menu. The wizard has nine steps. You can visit
+them in any order and come back later. A tick shows a finished step.</p>
+<p>If you prefer files to forms, two steps have a command-line twin:
+<a href="../cli/#linkit-profile-import"><code>linkit profile import</code></a> and
+<a href="../cli/#linkit-search-import"><code>linkit search import</code></a>. Examples are in
+<a href="../profile.example.json"><code>profile.example.json</code></a> and <a href="../search.example.toml"><code>search.example.toml</code></a>.</p>
+<h2 id="1-profile-and-cv">1. Profile and CV<a class="headerlink" href="#1-profile-and-cv" title="Permanent link">&para;</a></h2>
+<p><strong>Your profile</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Full name, email, phone, location</td>
+<td>Application forms, and your CV's contact details. Forms get your name split on spaces: the first word is the first name, the last word is the last name, and the 2nd word goes in a middle-name box (a form with a box for a third name gets the 3rd word).</td>
+</tr>
+<tr>
+<td>Your name in Arabic or English</td>
+<td>Only for forms that ask for your name in both languages. Leave it empty to use the spelling shown, which comes from a list of names on your computer, not AI.</td>
+</tr>
+<tr>
+<td>Skills (one per line)</td>
+<td>Ranking, and the only extra skills tailoring may mention</td>
+</tr>
+<tr>
+<td>Locked facts (one per line)</td>
+<td>Text the AI must never change: employers, job titles, degrees</td>
+</tr>
+</tbody>
+</table>
+<p>Numbers, dates and contact details are always locked, even if you list nothing.</p>
+<p>Your home place goes in one box as city, state or governorate, and country, separated by a
+comma, slash or dash: <code>Maadi, Cairo, Egypt</code>, <code>Maadi / Cairo / Egypt</code> or <code>Maadi - Cairo - Egypt</code>.
+The state is optional, and the country can come first. It fills "State" or "Governorate"
+questions on application forms.</p>
+<p><strong>Your CV.</strong> Upload a Word (<code>.docx</code>), OpenDocument (<code>.odt</code>), PDF or single-file LaTeX
+(<code>.tex</code>) file. Only words are ever changed, never layout or style. Maximum size is 10 MB.</p>
+<ul>
+<li><strong>Word and LaTeX</strong> are the most reliable.</li>
+<li><strong>ODT</strong> is converted to Word by LibreOffice.</li>
+<li><strong>PDF</strong> is converted to Word once. Conversion can garble text or layout, so you get a
+  preview. LinKit All will not tailor or apply with this CV until you press <strong>Approve this
+  as my CV</strong>.</li>
+<li><strong>LaTeX</strong> files must be one self-contained file (no <code>\input</code>) and need Tectonic.</li>
+</ul>
+<p>After uploading, the page lists the numbered text parts it reads from your CV. Check that
+they look right.</p>
+<h2 id="2-ai">2. AI<a class="headerlink" href="#2-ai" title="Permanent link">&para;</a></h2>
+<p>Pick one provider: ChatGPT plan (Codex CLI), Claude plan (Claude Code CLI), API key, or a
+local model. The wizard shows which CLIs are installed. Press <strong>Test connection</strong>, then
+<strong>Save</strong>. See <a href="../install/#ai-providers">Install</a> for the details of each.</p>
+<p>For an API key, set <code>LINKIT_API_KEY</code> in your environment. The wizard does not take the key.</p>
+<h2 id="3-search">3. Search<a class="headerlink" href="#3-search" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Job searches</strong>, one per line (for example <code>python developer</code>). A <code>/</code> between words makes
+  separate searches: <code>React/Next.JS Developer</code> becomes <code>React Developer</code> and <code>Next.JS Developer</code>.</li>
+<li><strong>Locations</strong>, one per line. Leave it empty for anywhere.</li>
+<li><strong>Posted within (days)</strong> and <strong>Max results per search, per site</strong>.</li>
+<li><strong>Job sites</strong>: LinkedIn, Indeed, Glassdoor, Google, ZipRecruiter, Wuzzuf, Bayt and Forasna.</li>
+<li><strong>Country for Indeed.</strong> Glassdoor is searched without a country.</li>
+<li><strong>Company career pages</strong>, one per line. Paste any careers page link. See <a href="../sources/">Sources</a>.</li>
+<li><strong>More job sources</strong>: job aggregators, job boards and single-company career sites, in three
+  tabs with a search box and <strong>Enable all in this group</strong> / <strong>Disable all</strong> (they act on the rows
+  shown). Every source is off until ticked. A source marked <strong>Needs an API key</strong> links to step 9.
+  Company job-board platforms (Greenhouse, Lever and so on) need no ticking: they work
+  automatically for any company you add.</li>
+<li><strong>Also search discovered company boards</strong>, with <strong>Boards per run</strong>: crawls the boards that
+  <code>linkit discover-boards</code> has stored (see <a href="../sources/">Sources</a>).</li>
+</ul>
+<h2 id="4-filters">4. Filters<a class="headerlink" href="#4-filters" title="Permanent link">&para;</a></h2>
+<p>Free rules that drop jobs before any AI is used: title words, locations, work mode
+(remote, hybrid and on-site are all checked by default), minimum monthly salary with its
+currency (only postings in that currency are compared), seniority, companies to avoid, and "at most one job per company".
+This step also holds the AI scoring settings: the score for auto-apply, the score for
+your review queue, how many jobs go to the AI per run, and jobs per AI call.
+See <a href="../matching/">Matching</a>.</p>
+<h2 id="5-application-answers">5. Application answers<a class="headerlink" href="#5-application-answers" title="Permanent link">&para;</a></h2>
+<p>Application forms ask the same things again and again. Answer them once here.</p>
+<ul>
+<li><strong>Basics:</strong> first and last name (optional overrides), city, country, current company and
+  title, LinkedIn, GitHub and portfolio links, years of experience, notice period, a default
+  for "How did you hear about us?", and whether you would relocate.</li>
+<li><strong>Work and visa (sensitive):</strong> countries you can legally work in, whether you need visa
+  sponsorship, salary expectation and currency.</li>
+<li><strong>Voluntary demographics:</strong> gender, race or ethnicity, Hispanic or Latino, veteran status,
+  disability. Each is optional.</li>
+<li><strong>Acknowledgements:</strong> whether LinKit All may accept required privacy notices, and whether
+  it may accept required legal agreements and "I certify my answers are true" statements.</li>
+</ul>
+<p>Anything you leave on <strong>Ask me when a form needs it</strong> is never guessed. The job waits in the
+<a href="../action-center/">Action Center</a> and asks you. LinKit All never picks "Prefer not to say"
+for you either; you have to choose it.</p>
+<div class="admonition warning">
+<p class="admonition-title">Legal acknowledgements</p>
+<p>"Accept for me" on legal agreements means LinKit All will tick arbitration agreements and
+"I certify" boxes in your name. Only choose it if you are comfortable with that.</p>
+</div>
+<h2 id="6-applying">6. Applying<a class="headerlink" href="#6-applying" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Submit real applications (live mode)</td>
+<td>Off means dry run. See <a href="../applying/">Applying</a>.</td>
+</tr>
+<tr>
+<td>Submit without asking me first</td>
+<td>Only in live mode. Off means each application waits for your click.</td>
+</tr>
+<tr>
+<td>Max applications per run</td>
+<td>Default 10</td>
+</tr>
+<tr>
+<td>Daily cap per job site</td>
+<td>Live submissions per site per day. Default 20</td>
+</tr>
+<tr>
+<td>Shortest and longest pause</td>
+<td>A random wait between live applications. Default 20 to 60 seconds</td>
+</tr>
+<tr>
+<td>Hide the browser window (headless)</td>
+<td>Off by default. You usually want to see Chrome.</td>
+</tr>
+<tr>
+<td>Use the AI form agent</td>
+<td>For sites without a dedicated handler</td>
+</tr>
+</tbody>
+</table>
+<p>The left menu shows <strong>Dry run</strong> or <strong>Live applying</strong> at all times.</p>
+<h2 id="7-vault">7. Vault<a class="headerlink" href="#7-vault" title="Permanent link">&para;</a></h2>
+<p>The vault stores, encrypted on this computer, the passwords LinKit All makes for job sites
+and your email app password or Microsoft sign-in. It is optional. Without it, applications that need an account
+wait in the Action Center.</p>
+<p>Choose a passphrase of at least 8 characters. <strong>It cannot be recovered.</strong> If you forget it,
+you have to start a new vault. "Remember on this computer" keeps the key in your system
+keyring so the vault opens by itself next time; turn it off on a shared computer.</p>
+<h2 id="8-email">8. Email<a class="headerlink" href="#8-email" title="Permanent link">&para;</a></h2>
+<p>Some job sites email a code or link to confirm a new account. If you connect your mailbox,
+LinKit All can read that email and finish the sign-up. It only reads. It never deletes mail
+or marks it as read.</p>
+<p>Gmail and Yahoo use an <strong>app password</strong>. Outlook, Hotmail, Live and MSN use
+<strong>Sign in with Microsoft</strong> instead (see below).</p>
+<p>For Gmail you need an <strong>app password</strong>. It is not your normal password.</p>
+<ol>
+<li>Turn on 2-Step Verification for your Google account, if it is not on already.</li>
+<li>Open your Google Account, then <strong>Security</strong>, then <strong>2-Step Verification</strong>, then
+   <strong>App passwords</strong>.</li>
+<li>Create an app password and name it <code>LinKit</code>.</li>
+<li>Copy the 16-character password and paste it into the wizard. Spaces are fine.</li>
+<li>Press <strong>Test and save</strong>.</li>
+</ol>
+<p>Unlock the vault first (step 7). The app password is kept in the vault.</p>
+<p>The address comes from your profile. Press the pencil next to it to use another one. The mail
+server is worked out from the address for Gmail, Yahoo and Outlook. Any other address uses
+Gmail's server, so it works only for a company mailbox hosted by Google.</p>
+<h3 id="outlook-hotmail-live-and-msn">Outlook, Hotmail, Live and MSN<a class="headerlink" href="#outlook-hotmail-live-and-msn" title="Permanent link">&para;</a></h3>
+<p>Microsoft no longer accepts app passwords, so these addresses sign in with Microsoft. LinKit
+All then reads and sends mail through Microsoft Graph, Microsoft's mail API, so the IMAP
+setting in outlook.com does not matter.</p>
+<ol>
+<li>Unlock the vault (step 7) and enter your address.</li>
+<li>Press <strong>Sign in with Microsoft</strong>. A Microsoft page opens in your browser.</li>
+<li>Sign in and allow LinKit All to read and send your email.</li>
+<li>Come back to LinKit All. It says you are connected.</li>
+</ol>
+<p>LinKit All keeps the sign-in (a refresh token) in the vault and renews it by itself. If
+Microsoft ends it (password change, or a long time without use), the app asks you to sign in
+again.</p>
+<p>This uses LinKit All's own Microsoft app, so there is nothing to set up. A fork that wants its
+own app registration can register one and set it in the <code>LINKIT_MS_CLIENT_ID</code> environment
+variable:</p>
+<ol>
+<li>Open <a href="https://portal.azure.com">the Azure portal</a>, then <strong>Microsoft Entra ID</strong>, then
+   <strong>App registrations</strong>, then <strong>New registration</strong>. A free Azure account works.</li>
+<li>Name it <code>LinKit All</code>. Under account types pick <strong>Personal Microsoft accounts only</strong>.</li>
+<li>Redirect URI: platform <strong>Public client/native (mobile &amp; desktop)</strong>, value
+   <code>http://localhost</code>.</li>
+<li>Under <strong>Authentication</strong>, set <strong>Allow public client flows</strong> to <strong>Yes</strong> and save.</li>
+<li>Under <strong>API permissions</strong>, choose <strong>Add a permission</strong>, <strong>Microsoft Graph</strong>, <strong>Delegated
+   permissions</strong>, and add <code>Mail.Read</code>, <code>Mail.Send</code> and <code>offline_access</code>.</li>
+<li>Copy the <strong>Application (client) ID</strong> from <strong>Overview</strong> into <code>LINKIT_MS_CLIENT_ID</code> and
+   restart LinKit All. It is not a secret. There is no client secret.</li>
+</ol>
+<p>In PowerShell (Windows): <code>$env:LINKIT_MS_CLIENT_ID = "&lt;id&gt;"; linkit</code>. In bash or zsh:
+   <code>LINKIT_MS_CLIENT_ID=&lt;id&gt; linkit</code>. To keep it, add it to your user environment variables.</p>
+<h2 id="9-api-keys">9. API keys<a class="headerlink" href="#9-api-keys" title="Permanent link">&para;</a></h2>
+<p>Some job sites share their listings through a free API: Adzuna (app ID and app key), Reed
+(API key), USAJobs (API key and the email you registered with) and WhatJobs (a publisher ID
+per country, written <code>gb=123, us=456</code>). Register on each site with the link on its card and
+paste the key. It is optional, and every card is separate.</p>
+<p>Unlock the vault first (step 7). The keys are kept there, encrypted, and are never shown in
+full again: a saved secret appears only as its last 4 characters. To change one field, leave
+the other secret fields blank and they keep their saved value. <strong>Remove</strong> deletes the key.</p>
+<h2 id="10-finish">10. Finish<a class="headerlink" href="#10-finish" title="Permanent link">&para;</a></h2>
+<p>A checklist shows what is ready: profile, CV, AI provider, a search or company, and
+LibreOffice. <strong>Find jobs now</strong> runs discover, enrich, rank and score. Nothing is applied
+to yet.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "content.code.copy", "search.highlight"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+    
+  </body>
+</html>
